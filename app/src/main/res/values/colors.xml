@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Brand -->
+    <color name="primary">#0D1117</color>
+    <color name="primary_variant">#161B22</color>
+    <color name="surface">#1C2333</color>
+    <color name="card_bg">#21262D</color>
+
+    <!-- Accent -->
+    <color name="accent">#00D4FF</color>
+    <color name="accent_secondary">#7C3AED</color>
+    <color name="accent_dim">#1A4A5A</color>
+
+    <!-- Text -->
+    <color name="text_primary">#E6EDF3</color>
+    <color name="text_secondary">#8B949E</color>
+    <color name="text_hint">#484F58</color>
+
+    <!-- Battery -->
+    <color name="battery_high">#3FB950</color>
+    <color name="battery_medium">#D29922</color>
+    <color name="battery_low">#F85149</color>
+
+    <!-- Temperature -->
+    <color name="temp_normal">#3FB950</color>
+    <color name="temp_medium">#D29922</color>
+    <color name="temp_high">#F85149</color>
+
+    <!-- Status -->
+    <color name="status_online">#3FB950</color>
+    <color name="status_offline">#484F58</color>
+
+    <!-- Divider -->
+    <color name="divider">#30363D</color>
+
+    <!-- White / Black -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>

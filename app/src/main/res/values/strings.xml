@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DeviceWatch</string>
+    <string name="register_title">Register Device</string>
+    <string name="register_subtitle">Set up this device on your local network</string>
+    <string name="device_name_hint">Device Name (e.g. Jeylo\'s Phone)</string>
+    <string name="btn_register">Register &amp; Start Monitoring</string>
+    <string name="main_device_label">Set as Main Device</string>
+    <string name="main_device_hint">Main device receives all alerts from other devices</string>
+    <string name="no_devices">No devices found.\nMake sure other phones have DeviceWatch installed and are on the same WiFi.</string>
+    <string name="settings_title">Settings &amp; Alerts</string>
+    <string name="all_alerts_label">Enable All Alerts</string>
+    <string name="low_battery_label">Low Battery Alert</string>
+    <string name="overheat_label">Overheat Alert</string>
+    <string name="full_charge_label">Fully Charged Alert</string>
+    <string name="accessory_label">Accessory Alerts</string>
+    <string name="save_settings">Save Settings</string>
+</resources>
